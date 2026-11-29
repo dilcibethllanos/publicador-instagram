@@ -1,20 +1,20 @@
 {
   "zona": "America/Tegucigalpa",
-  "proximo_horario": "2026-11-28T18:00:00-06:00",
-  "anterior_horario": "2026-11-28T12:00:00-06:00",
+  "proximo_horario": "2026-11-29T06:00:00-06:00",
+  "anterior_horario": "2026-11-28T21:30:00-06:00",
   "pausado": false,
   "siguiente": {
-    "id": "1UZeTb0RGTNl3w9EegtsLPEws7QPysZZo",
-    "nombre": "AD31",
+    "id": "1IpxoQCYgv2OFu9-V5giiCIJyW5pvEOrQ",
+    "nombre": "AD32",
     "caption": "Si quieres mas informacion comenta \"CLASE\"🚀 \n\n\n\n#franquiciaia #parati #negociosdigitales #emprendimientodigital",
     "propia": false,
     "elegido": false
   },
-  "portada": "portada.jpg?v=1UZeTb0RGTNl3w9EegtsLPEws7QPysZZo",
-  "pendientes": 7,
+  "portada": "portada.jpg?v=1IpxoQCYgv2OFu9-V5giiCIJyW5pvEOrQ",
+  "pendientes": 6,
   "ultimo": {
-    "nombre": "AD232",
-    "fecha": "2026-11-28T12:50:22-06:00"
+    "nombre": "AD31",
+    "fecha": "2026-11-28T23:06:20-06:00"
   },
   "ajustes": {
     "horarios": [
@@ -27,5 +27,5 @@
     "orden": "alfabetico",
     "pausado": false
   },
-  "actualizado": "2026-11-28T12:50:25-06:00"
+  "actualizado": "2026-11-28T23:06:22-06:00"
 }

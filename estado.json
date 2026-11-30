@@ -49,7 +49,8 @@
     "1IpxoQCYgv2OFu9-V5giiCIJyW5pvEOrQ",
     "1CxDAJOx37iokTMaZk6gtOMRljT6V4jqa",
     "17m9ezKdy6DGJBYjKsnmTdvlyCny6loCs",
-    "1auHzGJ0diAUZ-pTa5V2NAdC4XYDr6MnF"
+    "1auHzGJ0diAUZ-pTa5V2NAdC4XYDr6MnF",
+    "1lbOJhnZkz1MCdL1vFpeyGKInccapQZQ6"
   ],
   "horarios_hechos": [
     "2026-11-16 18:00",
@@ -100,7 +101,8 @@
     "2026-11-29 06:00",
     "2026-11-29 12:00",
     "2026-11-29 18:00",
-    "2026-11-29 21:30"
+    "2026-11-29 21:30",
+    "2026-11-30 06:00"
   ],
   "ultima_carpeta": -1,
   "nombres": {
@@ -153,16 +155,17 @@
     "1IpxoQCYgv2OFu9-V5giiCIJyW5pvEOrQ": "AD32.mp4",
     "1CxDAJOx37iokTMaZk6gtOMRljT6V4jqa": "AD33.mp4",
     "17m9ezKdy6DGJBYjKsnmTdvlyCny6loCs": "AD34.mp4",
-    "1auHzGJ0diAUZ-pTa5V2NAdC4XYDr6MnF": "AD35.mp4"
+    "1auHzGJ0diAUZ-pTa5V2NAdC4XYDr6MnF": "AD35.mp4",
+    "1lbOJhnZkz1MCdL1vFpeyGKInccapQZQ6": "AD36.mp4"
   },
   "siguiente": {
-    "id": "1lbOJhnZkz1MCdL1vFpeyGKInccapQZQ6",
-    "nombre": "AD36.mp4",
+    "id": "1pBDfIhlv6Kd1bS9DJiWhG1LG7-Scl440",
+    "nombre": "AD418.mp4",
     "forzado": false
   },
-  "portada_de": "1lbOJhnZkz1MCdL1vFpeyGKInccapQZQ6",
+  "portada_de": "1pBDfIhlv6Kd1bS9DJiWhG1LG7-Scl440",
   "ultimo": {
-    "nombre": "AD35",
-    "fecha": "2026-11-29T22:12:49-06:00"
+    "nombre": "AD36",
+    "fecha": "2026-11-30T06:03:13-06:00"
   }
 }

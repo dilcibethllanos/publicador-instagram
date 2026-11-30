@@ -1,10 +1,6 @@
 {
   "videos": [
     {
-      "id": "1auHzGJ0diAUZ-pTa5V2NAdC4XYDr6MnF",
-      "nombre": "AD35"
-    },
-    {
       "id": "1lbOJhnZkz1MCdL1vFpeyGKInccapQZQ6",
       "nombre": "AD36"
     },
@@ -13,5 +9,5 @@
       "nombre": "AD418"
     }
   ],
-  "actualizado": "2026-11-29T19:12:41-06:00"
+  "actualizado": "2026-11-29T22:12:53-06:00"
 }

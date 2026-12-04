@@ -203,6 +203,8 @@
   .caption h2 { margin: 0 0 6px; font-family: var(--texto); font-size: .95rem; font-weight: 600; color: var(--ciruela-suave); }
   .caption p { margin: 0; max-height: 15rem; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; max-width: 62ch; }
 
+  .hashtag { color: #0b5fd1; font-weight: 500; }
+
   .acciones-panel { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
   .pie { margin: 22px 0 0; font-size: .92rem; color: var(--ciruela-suave); text-wrap: balance; }
   .pie span { display: block; }
@@ -555,6 +557,19 @@
 
   /* ------------------------------------------------------------------ utilidades */
   function dos(n) { return (n < 10 ? "0" : "") + n; }
+  function pintarTexto(elemento, texto) {
+    elemento.textContent = "";
+    var patron = /[#@][\p{L}\p{N}_.]*[\p{L}\p{N}_]/gu, ultimo = 0, m;
+    while ((m = patron.exec(texto)) !== null) {
+      if (m.index > ultimo) elemento.appendChild(document.createTextNode(texto.slice(ultimo, m.index)));
+      var marca = document.createElement("span");
+      marca.className = "hashtag";
+      marca.textContent = m[0];
+      elemento.appendChild(marca);
+      ultimo = m.index + m[0].length;
+    }
+    if (ultimo < texto.length) elemento.appendChild(document.createTextNode(texto.slice(ultimo)));
+  }
   function plural(n, uno, varios) { return n + " " + (n === 1 ? uno : varios); }
 
   function aB64(texto) {
@@ -716,7 +731,7 @@
       etiquetas.textContent = marcas.join(". ");
       etiquetas.hidden = marcas.length === 0;
       if (siguiente.caption) {
-        $("caption").textContent = siguiente.caption;
+        pintarTexto($("caption"), siguiente.caption);
         caja.hidden = false;
         $("copiar").hidden = false;
       } else {

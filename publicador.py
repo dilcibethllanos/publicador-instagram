@@ -18,6 +18,7 @@ import hashlib
 import json
 import os
 import random
+import re
 import sys
 import time
 from datetime import datetime, timedelta
@@ -289,7 +290,17 @@ def publicar_reel_url(token, user_id, ruta_video, caption):
         borrar_de_cloudinary(public_id)
 
 
+def limpiar_caption(texto):
+    """Arregla lo que impide que Instagram convierta los hashtags en enlaces azules."""
+    texto = texto.replace("\u00a0", " ").replace("\u202f", " ").replace("\u2009", " ")  # espacios "raros"
+    texto = re.sub("[\u200b\u200c\u200d\u2060\ufeff]", "", texto)                      # caracteres invisibles
+    texto = texto.replace("\uff03", "#").replace("\ufe5f", "#")                           # almohadilla de otro tipo
+    texto = re.sub(r"(?<=[^\s#])#(?=\w)", " #", texto)                                    # "uno#dos" -> "uno #dos"
+    return "\n".join(linea.rstrip() for linea in texto.splitlines()).strip()
+
+
 def publicar_reel(token, user_id, ruta_video, caption):
+    caption = limpiar_caption(caption)
     if usar_cloudinary():
         return publicar_reel_url(token, user_id, ruta_video, caption)
     return publicar_reel_directo(token, user_id, ruta_video, caption)

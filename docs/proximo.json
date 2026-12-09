@@ -1,7 +1,7 @@
 {
   "zona": "America/Tegucigalpa",
-  "proximo_horario": "2026-12-08T18:00:00-06:00",
-  "anterior_horario": "2026-12-08T12:00:00-06:00",
+  "proximo_horario": "2026-12-08T21:30:00-06:00",
+  "anterior_horario": "2026-12-08T18:00:00-06:00",
   "pausado": false,
   "siguiente": null,
   "portada": null,
@@ -21,5 +21,5 @@
     "orden": "alfabetico",
     "pausado": false
   },
-  "actualizado": "2026-12-08T12:59:43-06:00"
+  "actualizado": "2026-12-08T19:18:46-06:00"
 }
